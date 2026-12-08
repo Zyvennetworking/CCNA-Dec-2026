@@ -1,0 +1,59 @@
+****Basics of Computer Networks****
+
+Computer network is a collection of interconnected devices that communicate with each other to exchange data and resources. 
+It enables efficient communication and supports services like email, file sharing, and internet access.
+
+Working
+Computer network operates by enabling devices to communicate and exchange data using a shared communication system. 
+Each device in the network follows predefined rules to ensure that data is transmitted accurately, efficiently, and securely.
+
+Day-to-day examples:
+•	Your phone connects to home Wi-Fi: that is a network.
+•	ATM: your card reaches the bank's server through a network.
+•	Railway ticket booking: thousands of counters share one central database.
+•	Office: 50 employees print on one printer.
+
+****Network Types****
+Categorizing computer networks according to the physical distance or area they cover, ranging from small personal spaces to large global regions. 
+Based on geographical area, computer networks are mainly divided into four types:
+
+ * MAN
+ * WAN
+ * LAN
+ * PAN
+
+ Metropolitan Area Network (MAN) 
+A MAN connects multiple networks within a city or metropolitan region.
+
+ Coverage Range: City or large town
+ Key Technologies: Fiber Optics, Microwave, Metro Ethernet
+ Real-World Example: City-wide ISP network
+ When It Is Used: To provide high-speed connectivity across a city
+
+Wide Area Network (WAN)
+A WAN connects networks over large geographical areas such as countries or continents.
+
+ Coverage Range: Country, continent, or global
+ Key Technologies: Leased lines, Satellite links, Internet
+ Real-World Example: The Internet
+ When It Is Used: To enable long-distance and global communication
+
+ Local Area Network (LAN)
+ This connects computers and devices within a limited area such as a home, office, or building.
+
+ Coverage Range: One room, building, or small campus
+ Key Technologies: Ethernet, Wi-Fi
+ Real-World Example: Home or office Wi-Fi network
+ When It Is Used: For fast and secure communication within a local location
+
+Personal Area Network (PAN)
+This connects personal devices within a very short range around a single user.
+
+ Coverage Range: 1–10 meters
+ Key Technologies: Bluetooth, NFC, Infrared
+ Real-World Example: Smartphone connected to wireless earbuds
+ When It Is Used: For short-range communication between personal devices
+
+
+/// Images has been uploaded for the reference understaing ///
+
