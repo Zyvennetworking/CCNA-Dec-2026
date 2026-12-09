@@ -1,0 +1,26 @@
+****What is a Client-Server Network?****
+This model are broadly used network model. In the Client-Server Network, Clients and servers are differentiated, and Specific servers and clients are present. 
+In Client-Server Network, a Centralized server is used to store the data because its management is centralized. 
+In Client-Server Network, the Server responds to the services which is requested by the Client.
+
+****What is Peer-to-Peer Network?****
+This model does not differentiate the clients and the servers, 
+In this each and every node is itself client and server. 
+In Peer-to-Peer Network, Each and every node can do both request and respond for the services.
+
+****Difference Between Client-Server and Peer-to-Peer Network****
+1. In a Client-Server Network, clients and servers are differentiated. A specific server and multiple clients are present. Whereas, in a Peer-to-Peer Network, clients and servers are not differentiated.
+
+2. A Client-Server Network focuses on information sharing. Whereas, a Peer-to-Peer Network focuses on connectivity between computers.
+
+3. In a Client-Server Network, a centralized server is used to store data. Whereas, in a Peer-to-Peer Network, each peer has its own data.
+
+4. In a Client-Server Network, the server provides services requested by clients. Whereas, in a Peer-to-Peer Network, each node can both request and provide services.
+
+5. Client-Server Networks are more expensive than Peer-to-Peer Networks. Whereas, Peer-to-Peer Networks are less expensive.
+
+6. Client-Server Networks are more stable and reliable than Peer-to-Peer Networks. Whereas, Peer-to-Peer Networks may become less stable as the number of peers increases.
+
+7. Client-Server Networks are used for both small and large networks. Whereas, Peer-to-Peer Networks are generally suitable for small networks with fewer than 10 computers.
+
+

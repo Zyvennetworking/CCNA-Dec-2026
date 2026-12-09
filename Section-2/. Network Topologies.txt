@@ -1,0 +1,43 @@
+****Star Topology****
+Star Topology is a network layout in which all devices are connected to a central device such as a switch or hub. All communication between devices passes through this central point.
+
+* Each device has a dedicated connection to the central node
+* Central device controls data transmission
+* Commonly used in Local Area Networks (LANs)
+Example: Computers connected to a switch in an office LAN
+
+****Bus Topology****
+
+Bus Topology is a network structure in which all devices are connected to a single main communication cable called the backbone. Data sent by any device travels along this common cable and is received by the intended device.
+
+* Uses a single backbone cable
+* All devices share the same communication channel
+* Terminators are placed at both ends of the cable
+Example: Traditional Ethernet networks that used a shared coaxial cable
+
+ ****Ring Topology****
+ Ring Topology is a network configuration in which each device is connected to two other devices, forming a closed circular path. Data travels around the ring in a fixed direction until it reaches its destination.
+
+* Forms a continuous circular structure
+* Each device acts as a repeater
+* Data passes through intermediate devices
+Example: Token Ring networks
+
+**** Mesh Topology ****
+Mesh Topology is a network structure in which each device is connected to multiple other devices, creating several communication paths within the network. 
+It provides high redundancy and reliability.
+
+* Devices are interconnected with dedicated links
+* Supports multiple paths for data transmission
+* Can be full mesh or partial mesh
+* Full mesh needs n(n-1)/2 links, so 5 devices need 10 links
+Example: Mesh networks used in wireless home or office networks
+
+****Hybrid Topology****
+Hybrid Topology is a network structure that combines two or more different types of topologies into a single system. 
+It is designed to meet specific organizational requirements by integrating the strengths of multiple network layouts.
+* Formed by combining different topologies
+* Customized according to network needs
+* Common in large enterprise environments
+* Supports complex network structures
+Example: A university network that uses star topology within buildings and connects those buildings using another topology
