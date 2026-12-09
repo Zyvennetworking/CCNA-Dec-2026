@@ -4,3 +4,68 @@ Enable communication by transmitting and receiving data between devices.
 Allow devices to connect to networks efficiently and securely.
 Improve network performance by reducing congestion and managing traffic.
 Extend network coverage and solve signal loss or attenuation problems.
+
+HUB:
+
+A Hub is a networking device that connects multiple computers in a network.
+
+It receives data from one computer.
+It sends that data to all connected computers.
+It does not identify the correct destination.
+It works at the Physical Layer (Layer 1) of the OSI model.
+Example: If Computer A sends data to Computer B, the hub sends that data to all connected computers.
+
+Repeater:
+
+A Repeater is a device that regenerates or strengthens a weakened network signal so that it can travel a longer distance.
+It receives a weak signal.
+It regenerates the signal.
+It sends the signal further.
+It works at the Physical Layer (Layer 1).
+
+Example: If a network cable is too long and the signal becomes weak, a repeater helps extend the network distance.
+
+Bridge:
+
+A Bridge connects two or more LAN segments and helps control traffic between them.
+
+It uses MAC addresses.
+It filters network traffic.
+It forwards data when necessary.
+It works at the Data Link Layer (Layer 2).
+
+Example: A bridge connects two sections of an office network and forwards data between them when required.
+
+Switch:
+
+A Switch connects multiple computers and devices within a local network (LAN).
+
+It uses MAC addresses to identify devices.
+It sends data only to the intended destination port in normal operation.
+It reduces unnecessary network traffic.
+It works mainly at the Data Link Layer (Layer 2).
+Example: If Computer A sends data to Computer B, the switch forwards the data to Computer B's port instead of sending it to every computer.
+
+Router:
+
+Router connects different networks and forwards data between them.
+
+It uses IP addresses.
+It selects the best available path for data.
+It connects a home or office network to the internet.
+It works at the Network Layer (Layer 3).
+Example: Your home Wi-Fi router connects your mobile phone and laptop to the internet.
+
+Firewall:
+
+A Firewall is a network security system that protects a computer or network from unauthorized access.
+
+It monitors incoming and outgoing traffic.
+
+It allows or blocks traffic based on security rules.
+
+It protects against unauthorized connections.
+
+It can work at multiple network layers.
+
+Example: A firewall can block suspicious internet traffic from accessing your computer.

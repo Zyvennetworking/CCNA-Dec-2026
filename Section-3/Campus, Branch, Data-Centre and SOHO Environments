@@ -1,0 +1,7 @@
+Campus: Multi-building network (e.g., college, IT park) supporting many wired and wireless users via a three-tier design.
+
+Branch: Remote small office (e.g., bank, retail store) connected to a head office via WAN or VPN.
+
+Data Centre: High-speed, redundant server facilities with dedicated power and cooling (e.g., AWS, company server rooms).
+
+SOHO: Simple, low-cost network for a few devices using a single all-in-one router/switch/Wi-Fi unit.
