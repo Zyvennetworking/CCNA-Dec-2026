@@ -1,0 +1,23 @@
+****Physical Network Design****
+Physical design is about the actual hardware and physical layout—how cables, devices, and rooms are wired and placed in the real world.
+
+What it defines: Cable types (Cat6 Ethernet, fiber optic, coaxial), patch panels, racks, switches, routers, wireless access points, and room/building layouts.
+
+****Logical Network Design****
+Logical design is about how data flows and how the network is organized in software/configuration, regardless of how the cables are physically laid out.
+
+What it defines: IP addressing schemes and subnets, VLANs (Virtual LANs), routing protocols (like OSPF or BGP), NAT, firewall rules, and access control policies.
+
+****Hierarchical Network Design****
+Hierarchical design splits a network into distinct functional layers so it scales cleanly, stays predictable, and is easier to troubleshoot. 
+
+The classic enterprise model has three tiers:
+
+Access Layer (Edge / Endpoint Level): 
+Connects end devices—PCs, laptops, printers, IP phones, and access points—into the network. Handles port security, VLAN assignment, and PoE (Power over Ethernet).
+
+Distribution Layer: 
+Aggregates traffic from multiple access switches, enforces policies (routing, ACLs, QoS, VLAN boundaries), and isolates failure domains before data reaches the backbone.
+
+Core Layer (Backbone): 
+Moves large volumes of traffic at very high speed between distribution blocks or data centers. Avoids slow packet manipulation or heavy filtering so forwarding stays fast and reliable.
