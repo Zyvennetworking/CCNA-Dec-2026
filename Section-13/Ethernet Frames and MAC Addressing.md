@@ -8,7 +8,7 @@ What is it?
 
 **The fields, in order**
 --------------------------------------------------------------------------------------------------------------------------------------
-Field	                         Size	            |                      Purpose                                                   |
+**Field**	                 |   **Size**	        |                  **Purpose**                                                   |
 -----------------------------|----------------------|--------------------------------------------------------------------------------|
 Preamble	                 |    7 bytes	        |        Alternating 1s and 0s that let the receiver sync its clock              |
 -----------------------------|----------------------|--------------------------------------------------------------------------------|
@@ -21,11 +21,12 @@ Source MAC	                 |    6 bytes	        |           Who sent the frame 
 Type (or Length)	         |    2 bytes	        |          What is inside: 0x0800 IPv4, 0x0806 ARP, 0x86DD IPv6                  |
 -----------------------------|----------------------|--------------------------------------------------------------------------------|
 Data (payload)	             |   46 to 1500 bytes	|       The packet from Layer 3                                                  |
--------------------------------------------------------------------------------------------------------------------------------------|
+-----------------------------|----------------------|--------------------------------------------------------------------------------|
 FCS (Frame Check Sequence)	 |    4 bytes	        |       CRC error check, in the trailer                                          |
 --------------------------------------------------------------------------------------------------------------------------------------
-Memory hook: Please Say Dear Sir Take Data Fast = Preamble, SFD, Destination, Source, Type, Data, FCS.
-Key points
+Memory hook: **P**lease **S**ay **D**ear **S**ir **T**ake **D**ata **F**ast = Preamble, SFD, Destination, Source, Type, Data, FCS.
+
+*Key points*
 •	Frame size is 64 to 1518 bytes (counted from Destination MAC to FCS; preamble and SFD are not counted). With an 802.1Q VLAN tag it can reach 1522.
 •	The maximum payload (MTU) is 1500 bytes. If the payload is below 46 bytes, padding is added to reach the 64-byte minimum.
 •	Smaller than 64 = runt frame. Larger than 1518 = giant frame (jumbo frames of about 9000 bytes are used only where configured).
