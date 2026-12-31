@@ -30,7 +30,7 @@ Real-time example: opening youtube.com
 4.	Network Access: Wi-Fi or Ethernet carries it over the first hop.
 
 **Topic 04: Mapping OSI Layers to the TCP/IP Model**
----------------|-------------------------|-------------------|
+--------------------------------------------------------------
 OSI layer	   |  TCP/IP layer (4-layer) |	5-layer version  |
 ---------------|-------------------------|-------------------|
 7 Application  |  Application	         |   Application     |
@@ -46,7 +46,7 @@ OSI layer	   |  TCP/IP layer (4-layer) |	5-layer version  |
 2 Data Link	   |  Network Access	     |   Data Link       |
 ---------------|-------------------------|-------------------|
 1 Physical	   |   Network Access	     |   Physical        |
----------------|-------------------------|-------------------|
+--------------------------------------------------------------
 **Key points**
 
 •	OSI layers 5, 6, 7 become one Application layer in TCP/IP, because real applications such as a browser handle formatting, encryption and sessions themselves.
