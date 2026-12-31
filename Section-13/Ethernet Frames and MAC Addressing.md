@@ -27,8 +27,10 @@ FCS (Frame Check Sequence)	 |    4 bytes	        |       CRC error check, in the
 Memory hook: **P**lease **S**ay **D**ear **S**ir **T**ake **D**ata **F**ast = Preamble, SFD, Destination, Source, Type, Data, FCS.
 
 *Key points*
-•	Frame size is 64 to 1518 bytes (counted from Destination MAC to FCS; preamble and SFD are not counted). With an 802.1Q VLAN tag it can reach 1522.
+•	Frame size is 64 to 1518 bytes (counted from Destination MAC to FCS; preamble and SFD are not counted). With an 802.1Q VLAN tag
+    it can reach 1522.
 •	The maximum payload (MTU) is 1500 bytes. If the payload is below 46 bytes, padding is added to reach the 64-byte minimum.
 •	Smaller than 64 = runt frame. Larger than 1518 = giant frame (jumbo frames of about 9000 bytes are used only where configured).
-•	FCS: the sender calculates a CRC value, and the receiver calculates it again. If they differ, the frame is dropped silently. Ethernet does not resend; TCP at Layer 4 notices and resends.
+•	FCS: the sender calculates a CRC value, and the receiver calculates it again. If they differ, the frame is dropped silently.    
+    Ethernet does not resend; TCP at Layer 4 notices and resends.
 •	Type field: tells the receiver which protocol should get the payload (IPv4, ARP, IPv6).
