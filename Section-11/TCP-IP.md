@@ -11,8 +11,8 @@ Example: the post office, simplified
 •	Network Access: the local postman and the roads.
 
 **The four layers**
-----------------|---------------------------------------------------------------------------------------------
-**TCP/IP layer**| **Job	Protocols and examples**                                                             |
+-------------------------------------------------------------------------------------------------------------
+**TCP/IP layer**|         **Job	Protocols and examples**                                                     |
 ----------------|--------------------------------------------------------------------------------------------|
 Application	    |  Gives services to user programs	HTTP, HTTPS, DNS, DHCP, FTP, SMTP, SSH, Telnet           | 
 ----------------|--------------------------------------------------------------------------------------------|
@@ -58,16 +58,16 @@ OSI layer	   |  TCP/IP layer (4-layer) |	5-layer version  |
 --------------------------------------------------------------
 Item	                     |OSI layer	 |   TCP/IP layer    |
 -----------------------------|-----------|-------------------|
-HTTP, DNS, SMTP	             |   7	     |    Application    |
+HTTP, DNS, SMTP	             |    7	     |    Application    |
 -----------------------------|-----------|-------------------|
-TLS/SSL (encryption)	     |   6 	     |    Application    |
+TLS/SSL (encryption)	     |    6 	 |    Application    |
 -----------------------------|-----------|-------------------|
-TCP, UDP	                 |   4	     |    Transport      |
+TCP, UDP	                 |    4	     |    Transport      |
 -----------------------------|-----------|-------------------|
-IP, ICMP	                 |   3	     |    Internet       |
+IP, ICMP	                 |    3	     |    Internet       |
 -----------------------------|-----------|-------------------|
-Ethernet frame, MAC, switch	 |   2	     |    Network Access |
+Ethernet frame, MAC, switch	 |    2	     |    Network Access |
 -----------------------------|-----------|-------------------|
-Cable, fibre, radio	         |   1	     |    Network Access |
+Cable, fibre, radio	         |    1	     |    Network Access |
 --------------------------------------------------------------
 Common confusion to clear: “Is TLS Layer 6 or 7?” In OSI exams the answer is Presentation (Layer 6) because of encryption. In practice it works between Application and Transport.
