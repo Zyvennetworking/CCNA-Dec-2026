@@ -4,7 +4,7 @@ What is it? A PDU is the name of the data unit at each layer. The name changes a
 
 ---------------------------------------------------------------------------------------
 **Layer**	     |     **PDU name**	       |         **What was added**                |
----------------------------------------------------------------------------------------|
+-----------------|-------------------------|-------------------------------------------|
 Application      |                         |                                           |
 Presentation     |        Data             |         Application data                  |
 Session	         |                         |	                                       |
