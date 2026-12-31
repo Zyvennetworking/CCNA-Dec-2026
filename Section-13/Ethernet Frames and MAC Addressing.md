@@ -11,7 +11,9 @@ What is it?
 Field	                         Size	                                   Purpose                                                   |
 -----------------------------|----------------------|--------------------------------------------------------------------------------|
 Preamble	                     7 bytes	                 Alternating 1s and 0s that let the receiver sync its clock              |
+-------------------------------------------------------------------------------------------------------------------------------------|
 SFD (Start Frame Delimiter)	     1 byte	                   Marks the real start of the frame                                         |
+-------------------------------------------------------------------------------------------------------------------------------------|
 Destination MAC	                 6 bytes	                    Who the frame is for                                                 |
 Source MAC	                     6 bytes	                    Who sent the frame                                                   |
 Type (or Length)	             2 bytes	                    What is inside: 0x0800 IPv4, 0x0806 ARP, 0x86DD IPv6                 |
