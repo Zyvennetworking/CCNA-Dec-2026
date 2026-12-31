@@ -8,17 +8,21 @@ What is it?
 
 **The fields, in order**
 --------------------------------------------------------------------------------------------------------------------------------------
-Field	                         Size	                                   Purpose                                                   |
+Field	                         Size	            |                      Purpose                                                   |
 -----------------------------|----------------------|--------------------------------------------------------------------------------|
-Preamble	                     7 bytes	                 Alternating 1s and 0s that let the receiver sync its clock              |
+Preamble	                 |    7 bytes	        |        Alternating 1s and 0s that let the receiver sync its clock              |
+-----------------------------|----------------------|--------------------------------------------------------------------------------|
+SFD (Start Frame Delimiter)	 |    1 byte	        |      Marks the real start of the frame                                         |
+-----------------------------|----------------------|--------------------------------------------------------------------------------|
+Destination MAC	             |    6 bytes	        |           Who the frame is for                                                 |
+-----------------------------|----------------------|--------------------------------------------------------------------------------|
+Source MAC	                 |    6 bytes	        |           Who sent the frame                                                   |
+-----------------------------|----------------------|--------------------------------------------------------------------------------|
+Type (or Length)	         |    2 bytes	        |          What is inside: 0x0800 IPv4, 0x0806 ARP, 0x86DD IPv6                  |
+-----------------------------|----------------------|--------------------------------------------------------------------------------|
+Data (payload)	             |   46 to 1500 bytes	|       The packet from Layer 3                                                  |
 -------------------------------------------------------------------------------------------------------------------------------------|
-SFD (Start Frame Delimiter)	     1 byte	                   Marks the real start of the frame                                         |
--------------------------------------------------------------------------------------------------------------------------------------|
-Destination MAC	                 6 bytes	                    Who the frame is for                                                 |
-Source MAC	                     6 bytes	                    Who sent the frame                                                   |
-Type (or Length)	             2 bytes	                    What is inside: 0x0800 IPv4, 0x0806 ARP, 0x86DD IPv6                 |
-Data (payload)	                46 to 1500 bytes	        The packet from Layer 3                                                  |
-FCS (Frame Check Sequence)	     4 bytes	                CRC error check, in the trailer                                          |
+FCS (Frame Check Sequence)	 |    4 bytes	        |       CRC error check, in the trailer                                          |
 --------------------------------------------------------------------------------------------------------------------------------------
 Memory hook: Please Say Dear Sir Take Data Fast = Preamble, SFD, Destination, Source, Type, Data, FCS.
 Key points
