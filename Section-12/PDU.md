@@ -3,12 +3,12 @@
 What is it? A PDU is the name of the data unit at each layer. The name changes as headers are added.
 
 ---------------------------------------------------------------------------------------
-**Layer**	           **PDU name**	                 **What was added**                |
+**Layer**	     |     **PDU name**	       |         **What was added**                |
 ---------------------------------------------------------------------------------------|
-Application                                                                            |
-Presentation              Data                       Application data                  |
-Session	                                  	                                           |
----------------------------------------------------------------------------------------|
+Application      |                         |                                           |
+Presentation     |        Data             |         Application data                  |
+Session	         |                         |	                                       |
+-----------------|-------------------------|-------------------------------------------|
 Transport	     |Segment/Datagram(TCP/UDP)|      Port numbers, sequence, flags        |  
 -----------------|-------------------------|-------------------------------------------|
 Network	         |      Packet	           |         Source and destination IP         |   
